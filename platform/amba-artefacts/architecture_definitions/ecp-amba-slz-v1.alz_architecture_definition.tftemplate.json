@@ -1,0 +1,60 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Azure/Azure-Landing-Zones-Library/main/schemas/architecture_definition.json",
+  "name": "ecp-amba-slz-v1",
+  "management_groups": [
+    {
+      "archetypes": [
+        "amba_root"
+      ],
+      "display_name": "Deployment ${ecp_environment_name}",
+      "exists": false,
+      "id": "${ecp_environment_name}-mg-ecpa-deployment",
+      "parent_id": null
+    },
+    {
+      "archetypes": [
+        "amba_platform"
+      ],
+      "display_name": "Platform ${ecp_environment_name}",
+      "exists": false,
+      "id": "${ecp_environment_name}-mg-ecpa-platform",
+      "parent_id": "${ecp_environment_name}-mg-ecpa-deployment"
+    },
+    {
+      "archetypes": [
+        "amba_landing_zones"
+      ],
+      "display_name": "Landing Zones ${ecp_environment_name}",
+      "exists": false,
+      "id": "${ecp_environment_name}-mg-ecpa-landingzones",
+      "parent_id": "${ecp_environment_name}-mg-ecpa-deployment"
+    },
+    {
+      "archetypes": [
+        "amba_management"
+      ],
+      "display_name": "Management ${ecp_environment_name}",
+      "exists": false,
+      "id": "${ecp_environment_name}-mg-ecpa-platform-management",
+      "parent_id": "${ecp_environment_name}-mg-ecpa-platform"
+    },
+    {
+      "archetypes": [
+        "amba_connectivity"
+      ],
+      "display_name": "Connectivity ${ecp_environment_name}",
+      "exists": false,
+      "id": "${ecp_environment_name}-mg-ecpa-platform-connectivity",
+      "parent_id": "${ecp_environment_name}-mg-ecpa-platform"
+    },
+    {
+      "archetypes": [
+        "amba_identity"
+      ],
+      "display_name": "Identity ${ecp_environment_name}",
+      "exists": false,
+      "id": "${ecp_environment_name}-mg-ecpa-platform-identity",
+      "parent_id": "${ecp_environment_name}-mg-ecpa-platform"
+    }
+  ]
+}
