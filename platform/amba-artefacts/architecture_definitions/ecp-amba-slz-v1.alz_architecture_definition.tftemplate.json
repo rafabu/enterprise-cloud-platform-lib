@@ -7,7 +7,7 @@
         "amba_root"
       ],
       "display_name": "Deployment ${ecp_environment_name}",
-      "exists": false,
+      "exists": true,
       "id": "${ecp_environment_name}-mg-ecpa-deployment",
       "parent_id": null
     },
@@ -16,7 +16,7 @@
         "amba_platform"
       ],
       "display_name": "Platform ${ecp_environment_name}",
-      "exists": false,
+      "exists": true,
       "id": "${ecp_environment_name}-mg-ecpa-platform",
       "parent_id": "${ecp_environment_name}-mg-ecpa-deployment"
     },
@@ -25,7 +25,7 @@
         "amba_landing_zones"
       ],
       "display_name": "Landing Zones ${ecp_environment_name}",
-      "exists": false,
+      "exists": true,
       "id": "${ecp_environment_name}-mg-ecpa-landingzones",
       "parent_id": "${ecp_environment_name}-mg-ecpa-deployment"
     },
@@ -34,7 +34,7 @@
         "amba_management"
       ],
       "display_name": "Management ${ecp_environment_name}",
-      "exists": false,
+      "exists": true,
       "id": "${ecp_environment_name}-mg-ecpa-platform-management",
       "parent_id": "${ecp_environment_name}-mg-ecpa-platform"
     },
@@ -43,7 +43,7 @@
         "amba_connectivity"
       ],
       "display_name": "Connectivity ${ecp_environment_name}",
-      "exists": false,
+      "exists": true,
       "id": "${ecp_environment_name}-mg-ecpa-platform-connectivity",
       "parent_id": "${ecp_environment_name}-mg-ecpa-platform"
     },
@@ -52,7 +52,7 @@
         "amba_identity"
       ],
       "display_name": "Identity ${ecp_environment_name}",
-      "exists": false,
+      "exists": true,
       "id": "${ecp_environment_name}-mg-ecpa-platform-identity",
       "parent_id": "${ecp_environment_name}-mg-ecpa-platform"
     }
