@@ -2,8 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/Azure/Azure-Landing-Zones-Library/main/schemas/archetype_definition.json",
   "name": "ecp-platform",
   "policy_assignments": [
-    "Deploy-Private-DNS-Zones",
-    "ECP-Deploy-Private-DNS-Z"
+    "Deploy-Private-DNS-Zones"
   ],
   "policy_definitions": [],
   "policy_set_definitions": [],
