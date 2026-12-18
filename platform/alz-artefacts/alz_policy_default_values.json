@@ -78,12 +78,6 @@
             "azureCognitiveServicesPrivateDnsZoneId"
           ],
           "policy_assignment_name": "Deploy-Private-DNS-Zones"
-        },
-        {
-          "parameter_names": [
-            "azureCognitiveServicesPrivateDnsZoneId"
-          ],
-          "policy_assignment_name": "ECP-Deploy-Private-DNS-Z"
         }
       ]
     },
@@ -93,9 +87,9 @@
       "policy_assignments": [
         {
           "parameter_names": [
-            "azureOpenAiPrivateDnsZoneId"
+            "azureOpenAIPrivateDnsZoneId"
           ],
-          "policy_assignment_name": "ECP-Deploy-Private-DNS-Z"
+          "policy_assignment_name": "Deploy-Private-DNS-Zones"
         }
       ]
     },
@@ -105,9 +99,9 @@
       "policy_assignments": [
         {
           "parameter_names": [
-            "azureAiServicesPrivateDnsZoneId"
+            "azureAIServicesPrivateDnsZoneId"
           ],
-          "policy_assignment_name": "ECP-Deploy-Private-DNS-Z"
+          "policy_assignment_name": "Deploy-Private-DNS-Zones"
         }
       ]
     },
@@ -119,7 +113,7 @@
           "parameter_names": [
             "azureApiManagementPrivateDnsZoneId"
           ],
-          "policy_assignment_name": "ECP-Deploy-Private-DNS-Z"
+          "policy_assignment_name": "Deploy-Private-DNS-Zones"
         }
       ]
     },
@@ -246,6 +240,18 @@
       ]
     },
     {
+      "default_name": "private_dns_zone_id_azure_bot_svc_token",
+      "description": "The resource ID of the private DNS zone for Azure Bot Service (Token).",
+      "policy_assignments": [
+        {
+          "parameter_names": [
+            "azureBotServiceTokenPrivateDnsZoneId"
+          ],
+          "policy_assignment_name": "Deploy-Private-DNS-Zones"
+        }
+      ]
+    },
+    {
       "default_name": "private_dns_zone_id_azure_cosmos_db_cassandra",
       "description": "The resource ID of the private DNS zone for Azure Cosmos DB Cassandra.",
       "policy_assignments": [
@@ -282,6 +288,18 @@
       ]
     },
     {
+      "default_name": "private_dns_zone_id_azure_cosmos_db_postgres",
+      "description": "The resource ID of the private DNS zone for Azure Cosmos DB for PostgreSQL.",
+      "policy_assignments": [
+        {
+          "parameter_names": [
+            "azureCosmosPostgreSQLPrivateDnsZoneId"
+          ],
+          "policy_assignment_name": "Deploy-Private-DNS-Zones"
+        }
+      ]
+    },
+    {
       "default_name": "private_dns_zone_id_azure_cosmos_db_sql",
       "description": "The resource ID of the private DNS zone for Azure Cosmos DB SQL.",
       "policy_assignments": [
@@ -301,16 +319,6 @@
           "parameter_names": [
             "azureCosmosTablePrivateDnsZoneId"
           ],
-          "policy_assignment_name": "Deploy-Private-DNS-Zones"
-        }
-      ]
-    },
-    {
-      "default_name": "private_dns_zone_id_azure_data_explorer",
-      "description": "The resource ID of the private DNS zone for Azure Data Explorer.",
-      "policy_assignments": [
-        {
-          "parameter_names": [],
           "policy_assignment_name": "Deploy-Private-DNS-Zones"
         }
       ]
@@ -369,7 +377,9 @@
       "description": "The resource ID of the private DNS zone for Azure Digital Twins.",
       "policy_assignments": [
         {
-          "parameter_names": [],
+          "parameter_names": [
+            "azureDigitalTwinsPrivateDnsZoneId"
+          ],
           "policy_assignment_name": "Deploy-Private-DNS-Zones"
         }
       ]
@@ -418,6 +428,30 @@
         {
           "parameter_names": [
             "azureHDInsightPrivateDnsZoneId"
+          ],
+          "policy_assignment_name": "Deploy-Private-DNS-Zones"
+        }
+      ]
+    },
+    {
+      "default_name": "private_dns_zone_id_azure_healthcare",
+      "description": "The resource ID of the private DNS zone for Azure Health Data Services.",
+      "policy_assignments": [
+        {
+          "parameter_names": [
+            "azureHealthDataServicesPrivateDnsZoneId"
+          ],
+          "policy_assignment_name": "Deploy-Private-DNS-Zones"
+        }
+      ]
+    },
+    {
+      "default_name": "private_dns_zone_id_azure_healthcare_dicom",
+      "description": "The resource ID of the private DNS zone for Azure Health Data Services DICOM.",
+      "policy_assignments": [
+        {
+          "parameter_names": [
+            "azureHealthDataServicesDicomPrivateDnsZoneId"
           ],
           "policy_assignment_name": "Deploy-Private-DNS-Zones"
         }
@@ -497,11 +531,25 @@
       ]
     },
     {
-      "default_name": "private_dns_zone_id_azure_maria_db_server",
-      "description": "The resource ID of the private DNS zone for Azure Database for MariaDB.",
+      "default_name": "private_dns_zone_id_azure_managed_hsm",
+      "description": "The resource ID of the private DNS zone for Azure Key Vault Managed HSM.",
       "policy_assignments": [
         {
-          "parameter_names": [],
+          "parameter_names": [
+            "azureManagedHSMPrivateDnsZoneId"
+          ],
+          "policy_assignment_name": "Deploy-Private-DNS-Zones"
+        }
+      ]
+    },
+    {
+      "default_name": "private_dns_zone_id_azure_managed_redis",
+      "description": "The resource ID of the private DNS zone for Azure Managed Redis.",
+      "policy_assignments": [
+        {
+          "parameter_names": [
+            "azureManagedRedisPrivateDnsZoneId"
+          ],
           "policy_assignment_name": "Deploy-Private-DNS-Zones"
         }
       ]
@@ -585,7 +633,9 @@
       "description": "The resource ID of the private DNS zone for Azure Database for MySQL.",
       "policy_assignments": [
         {
-          "parameter_names": [],
+          "parameter_names": [
+            "azureMySQLPrivateDnsZoneId"
+          ],
           "policy_assignment_name": "Deploy-Private-DNS-Zones"
         }
       ]
@@ -595,7 +645,69 @@
       "description": "The resource ID of the private DNS zone for Azure Database for PostgreSQL.",
       "policy_assignments": [
         {
-          "parameter_names": [],
+          "parameter_names": [
+            "azurePostgreSQLPrivateDnsZoneId"
+          ],
+          "policy_assignment_name": "Deploy-Private-DNS-Zones"
+        }
+      ]
+    },
+    {
+      "default_name": "private_dns_zone_id_azure_power_bi_dedicated",
+      "description": "The resource ID of the private DNS zone for Power BI Dedicated.",
+      "policy_assignments": [
+        {
+          "parameter_names": [
+            "azurePowerBIDedicatedPrivateDnsZoneId"
+          ],
+          "policy_assignment_name": "Deploy-Private-DNS-Zones"
+        }
+      ]
+    },
+    {
+      "default_name": "private_dns_zone_id_azure_power_bi_power_query",
+      "description": "The resource ID of the private DNS zone for Power BI Power Query.",
+      "policy_assignments": [
+        {
+          "parameter_names": [
+            "azurePowerBIPowerQueryPrivateDnsZoneId"
+          ],
+          "policy_assignment_name": "Deploy-Private-DNS-Zones"
+        }
+      ]
+    },
+    {
+      "default_name": "private_dns_zone_id_azure_power_bi_tenant_analysis",
+      "description": "The resource ID of the private DNS zone for Power BI Tenant Analysis.",
+      "policy_assignments": [
+        {
+          "parameter_names": [
+            "azurePowerBIAnalysisPrivateDnsZoneId"
+          ],
+          "policy_assignment_name": "Deploy-Private-DNS-Zones"
+        }
+      ]
+    },
+    {
+      "default_name": "private_dns_zone_id_azure_purview_account",
+      "description": "The resource ID of the private DNS zone for Microsoft Purview Account.",
+      "policy_assignments": [
+        {
+          "parameter_names": [
+            "azurePurviewAccountPrivateDnsZoneId"
+          ],
+          "policy_assignment_name": "Deploy-Private-DNS-Zones"
+        }
+      ]
+    },
+    {
+      "default_name": "private_dns_zone_id_azure_purview_studio",
+      "description": "The resource ID of the private DNS zone for Microsoft Purview Portal (Studio).",
+      "policy_assignments": [
+        {
+          "parameter_names": [
+            "azurePurviewPortalPrivateDnsZoneId"
+          ],
           "policy_assignment_name": "Deploy-Private-DNS-Zones"
         }
       ]
@@ -666,17 +778,9 @@
       "description": "The resource ID of the private DNS zone for Azure SQL Database.",
       "policy_assignments": [
         {
-          "parameter_names": [],
-          "policy_assignment_name": "Deploy-Private-DNS-Zones"
-        }
-      ]
-    },
-    {
-      "default_name": "private_dns_zone_id_azure_static_web_apps",
-      "description": "The resource ID of the private DNS zone for Azure Static Web Apps.",
-      "policy_assignments": [
-        {
-          "parameter_names": [],
+          "parameter_names": [
+            "azureSqlServerPrivateDnsZoneId"
+          ],
           "policy_assignment_name": "Deploy-Private-DNS-Zones"
         }
       ]
@@ -745,16 +849,6 @@
             "azureStorageStaticWebPrivateDnsZoneId",
             "azureStorageStaticWebSecPrivateDnsZoneId"
           ],
-          "policy_assignment_name": "Deploy-Private-DNS-Zones"
-        }
-      ]
-    },
-    {
-      "default_name": "private_dns_zone_id_azure_synapse",
-      "description": "The resource ID of the private DNS zone for Azure Synapse Analytics.",
-      "policy_assignments": [
-        {
-          "parameter_names": [],
           "policy_assignment_name": "Deploy-Private-DNS-Zones"
         }
       ]
